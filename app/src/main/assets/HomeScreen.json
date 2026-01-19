@@ -1,0 +1,75 @@
+{
+  "appBar": {
+    "type": "AppBar",
+    "title": "Home Screen"
+  },
+  "screenBody": {
+    "type": "Column",
+    "content": [
+      {
+        "type": "Row",
+        "id": "Light",
+        "action": {
+          "path": "assets/LightScreen.json"
+        },
+        "children": [
+          {
+            "type": "ImageView",
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFgaG6SXeZCi4U8FCckS2Z_MznP8jz4C8diL2o_LIm&s",
+            "width": "70",
+            "height": "50"
+          },
+          {
+            "type": "TextView",
+            "text": "Light Strips",
+            "width": "150",
+            "height": "50"
+          }
+        ]
+      },
+      {
+        "type": "Row",
+        "id": "camera",
+        "action": {
+          "path": "assets/CameraScreen.json"
+        },
+        "children": [
+          {
+            "type": "ImageView",
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqUPv7MDsQksxT3xsb4zVzSmCPtvN9MMQj2iFyRwXRAg&s",
+            "width": "70",
+            "height": "50"
+          },
+          {
+            "type": "TextView",
+            "text": "Indoor Camera",
+            "width": "150",
+            "height": "50"
+          }
+        ]
+      },
+      {
+        "type": "Row",
+        "id": "plug",
+        "action": {
+          "path": "assets/PlugInScreen.json"
+        },
+        "children": [
+          {
+            "type": "ImageView",
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVOEF9_Dq2a0YUwEcxB1uTia67jKOwO00odQOXPJk6SA&s",
+            "width": "70",
+            "height": "90"
+          },
+          {
+            "type": "TextView",
+            "text": "Plug In",
+            "width": "150",
+            "height": "50"
+          }
+        ]
+      }
+    ]
+  }
+}
+

@@ -1,0 +1,32 @@
+{
+    "bottomAppBar": [
+      {
+        "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9x-Ld4f3vhqG9CR3Zmuw81T_tVAuxayS1vivw7ayvSg&s",
+        "label": "Home",
+        "action": {
+          "path": "assets/HomeScreen.json"
+        }
+      },
+      {
+        "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQluKkZiOMpIuiGA_-zsl0XLMTFddB2jPQ4UKk7mvAdiQ&s",
+        "label": "Event",
+        "action": {
+          "path": "assets/EventScreen.json"
+        }
+      },
+      {
+        "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCV-Lu93ar25UBnLnx116O-8qW1VgF6StP7jUNh-lC1A&s",
+        "label": "Monitoring",
+        "action": {
+          "path": "assets/MonitoringScreen.json"
+        }
+      },
+      {
+        "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmNf7PSvRpbySf-O3h54cG9eKtMNLNBV3G4WFWiTavPw&s",
+        "label": "Account",
+        "action": {
+          "path": "assets/AccountScreen.json"
+        }
+      }
+    ]
+}

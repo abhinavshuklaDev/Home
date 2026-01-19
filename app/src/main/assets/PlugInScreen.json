@@ -1,0 +1,23 @@
+{
+  "id": "PlugInScreen",
+  "children": [
+    {
+      "type": "ImageView",
+      "src": "https://media.istockphoto.com/id/1340117122/photo/cube-with-shopping-trolley-symbol-on-the-laptop-keyboard.jpg?s=2048x2048&w=is&k=20&c=QjEKcZdrJCcQhq8Z-ul0T8nxLdeSmVeU6xjXXItH7EU=",
+      "height": "200",
+      "width": "350"
+    },
+    {
+      "type": "TextView",
+      "text": "Plug In Screen",
+      "width": "150",
+      "height": "50"
+    },
+    {
+      "type": "Button",
+      "text": "Go Back",
+      "width": "150",
+      "height": "70"
+    }
+  ]
+}

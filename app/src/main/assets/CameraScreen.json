@@ -1,0 +1,73 @@
+{
+  "appBar":{
+    "type": "AppBar",
+    "navigationIcon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS86SGkfzdE5J5S4agUldGe719a20aoipQpNpxBADER3A&s",
+    "title": "Camera Screen",
+    "actions": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbY4D9ZeF2aK8JzKW4m9TlovLl1wnAsGCOgSC-986qBQ&s"
+  },
+  "screenBody":{
+    "type": "Column",
+    "content": [
+      {
+        "type": "Row",
+        "children": [
+          {
+            "type": "TextView",
+            "text": "HD"
+          },
+          {
+            "type": "TextView",
+            "text": "Live"
+          },
+          {
+            "type": "TextView",
+            "text": "Auto"
+          }
+        ]
+      },
+      {
+        "type": "Box",
+        "children": [
+          {
+            "type": "TextView",
+            "text": "Device is offline"
+          },
+          {
+            "type": "TextView",
+            "text": "Please check your internet connection"
+          }
+        ]
+      },
+      {
+        "type": "Row",
+        "children": [
+          {
+            "type": "Column",
+            "children": [
+              {
+                "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLHY-sIVcO5A15iAz8-mRI2RYgCLn3d5H0OMY4NYUBoA&s",
+                "text": "Sound"
+              },
+              {
+                "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFJH8lBq83BEOH8TGr8j6SHsEBQ5KW3Zi0sa4vQbVIDA&s",
+                "text": "Record"
+              },
+              {
+                "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCyFm6Tpz7aRgBbh5XOvtqwxAQnNL8HWhXal5K0q34Zw&s",
+                "text": "Speak"
+              },
+              {
+                "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwqcrghcCBxUvLuMfA1NKaqrYb0UFcv-S1__C36mH1rw&s",
+                "text": "Take photo"
+              },
+              {
+                "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbXc_IVRcTh0mH5QwWQFg5JIdS3Mwl040bN9XLeZnK0w&s",
+                "text": "More"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "appBar":{
+        "type": "AppBar",
+        "navigationIcon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS86SGkfzdE5J5S4agUldGe719a20aoipQpNpxBADER3A&s",
+        "title": "Light Screen",
+        "actions":{
+          "path": "SettingScreen",
+          "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbY4D9ZeF2aK8JzKW4m9TlovLl1wnAsGCOgSC-986qBQ&s"
+        }
+      },
+  "settingScreen": {
+    "appBar": {
+      "navigationIcon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS86SGkfzdE5J5S4agUldGe719a20aoipQpNpxBADER3A&s",
+      "title": "Settings"
+    },
+    "screenBody": {
+      "type": "Column",
+      "content": [
+        {
+          "text": "Name",
+          "deviceName": "Color Bulb",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "text": "Device icon",
+          "deviceIcon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJUXgp66Fup6sZfv4meOzOJvDRKE_Kf6TEYhbWoF5hng&s",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "text": "Power loss recovery",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "text": "Sleep routines",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "text": "Scenes",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "text": "Timer",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "text": "Rules",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "text": "Device info",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "text": "Roku support",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "text": "Check for firmware update",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "text": "Vacation Mode",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "text": "Sun Match",
+          "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fMPGRVzdHPeNyBpB714y3c8TSZbwuKqsnb0ZBispzA&s"
+        },
+        {
+          "type": "Button",
+          "buttonText": "Delete device"
+        }
+      ]
+    }
+  },
+  "screenBody":{
+    "type": "Column",
+    "content": [
+      {
+        "type": "ImageView",
+        "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFdD_ieenJpB8s0cQ-W_5Cm56-y0I_8l8PReN7w743dg&s",
+        "height": "150",
+        "width": "120"
+      },
+      {
+        "type": "TextView",
+        "text": "Color Bulb",
+        "height": "150",
+        "width": "120"
+      },
+      {
+        "type": "Row",
+        "children": [
+          {
+            "type": "TextView",
+            "text": "Scenes",
+            "height": "150",
+            "width": "120"
+          },
+          {
+            "type": "TextView",
+            "text": "Save",
+            "height": "150",
+            "width": "120"
+          }
+        ]
+      },
+      {
+        "type": "ScenesTextView",
+        "text": "Color Temperature Scenes "
+      },
+      {
+        "type": "LazyRow",
+        "colors": [
+          {
+            "color": "#FF0000",
+            "name": "Red"
+          },
+          {
+            "color": "#00FF00",
+            "name": "Green"
+          },
+          {
+            "color": "#0000FF",
+            "name": "Blue"
+          },
+          {
+            "color": "#FFFF00",
+            "name": "Yellow"
+          },
+          {
+            "color": "#FF00FF",
+            "name": "Magenta"
+          }
+        ]
+      },
+      {
+        "type": "ColorScenesTextView",
+        "text": "Color Scenes"
+      },
+      {
+        "type": "ColorRow",
+        "colorScenes": [
+          {
+            "color": "#FF0000",
+            "name": "Red"
+          },
+          {
+            "color": "#00FF00",
+            "name": "Green"
+          },
+          {
+            "color": "#0000FF",
+            "name": "Blue"
+          },
+          {
+            "color": "#FFFF00",
+            "name": "Yellow"
+          },
+          {
+            "color": "#FF00FF",
+            "name": "Magenta"
+          }
+        ]
+      }
+    ]
+  }
+}
